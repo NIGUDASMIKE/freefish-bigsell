@@ -1,0 +1,4 @@
+interface:
+  display_name: "闲鱼资料上架与托管"
+  short_description: "分类归档百度网盘、筛选可售资料、配对闲鱼商品和付款后自动发货"
+  default_prompt: "用 $xianyu-digital-shelf 检查我的资料库，按已授权范围归档、上架并复核每个商品的交付链接。"
